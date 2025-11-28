@@ -1,3 +1,94 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-1",
+      "description": "A beautifully arranged living room with minimalist decor.",
+      "imageUrl": "https://images.unsplash.com/photo-1631679706909-1844bbd07221?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxsaXZpbmclMjByb29tfGVufDB8fHx8MTc2NDMxNzY4MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "living room"
+    },
+    {
+      "id": "product-vase-1",
+      "description": "An elegant ceramic vase with a matte finish.",
+      "imageUrl": "https://images.unsplash.com/photo-1660721671073-e139688fa3cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjZXJhbWljJTIwdmFzZXxlbnwwfHx8fDE3NjQzMzczNzN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ceramic vase"
+    },
+    {
+      "id": "product-cushion-1",
+      "description": "A soft linen cushion with a subtle texture.",
+      "imageUrl": "https://images.unsplash.com/photo-1574441038618-2e3beb562baf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxsaW5lbiUyMGN1c2hpb258ZW58MHx8fHwxNzY0MjU1MDczfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "linen cushion"
+    },
+    {
+      "id": "product-lamp-1",
+      "description": "A minimalist table lamp with a wooden base.",
+      "imageUrl": "https://images.unsplash.com/photo-1660603135468-6e3be1a106c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx0YWJsZSUyMGxhbXB8ZW58MHx8fHwxNzY0Mjk3MDA0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "table lamp"
+    },
+    {
+      "id": "product-mirror-1",
+      "description": "A round wall mirror with a thin brass frame.",
+      "imageUrl": "https://images.unsplash.com/photo-1703352138474-adba20ac122c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d2FsbCUyMG1pcnJvcnxlbnwwfHx8fDE3NjQzNDAzNDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wall mirror"
+    },
+    {
+      "id": "product-planter-1",
+      "description": "A set of modern ceramic planters.",
+      "imageUrl": "https://images.unsplash.com/photo-1629380321590-3b3f75d66dec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjZXJhbWljJTIwcGxhbnRlcnN8ZW58MHx8fHwxNzY0MzQwMzQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ceramic planters"
+    },
+    {
+      "id": "product-throw-1",
+      "description": "A cozy wool throw blanket.",
+      "imageUrl": "https://images.unsplash.com/photo-1675273316258-0519f62da0d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3b29sJTIwYmxhbmtldHxlbnwwfHx8fDE3NjQzNDAzNDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wool blanket"
+    },
+    {
+      "id": "product-art-1",
+      "description": "An abstract art print with calming colors.",
+      "imageUrl": "https://images.unsplash.com/photo-1618331833071-ce81bd50d300?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhYnN0cmFjdCUyMGFydHxlbnwwfHx8fDE3NjQzMjY2OTB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract art"
+    },
+    {
+      "id": "product-rug-1",
+      "description": "A handwoven jute rug.",
+      "imageUrl": "https://images.unsplash.com/photo-1757769329920-5c31af2f48dd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxqdXRlJTIwcnVnfGVufDB8fHx8MTc2NDI3OTg3N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "jute rug"
+    },
+    {
+      "id": "product-candles-1",
+      "description": "Scented soy wax candles in glass jars.",
+      "imageUrl": "https://images.unsplash.com/photo-1570823635306-250abb06d4b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzY2VudGVkJTIwY2FuZGxlc3xlbnwwfHx8fDE3NjQyNjc1MTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "scented candles"
+    },
+    {
+      "id": "product-clock-1",
+      "description": "A minimalist wall clock with no numbers.",
+      "imageUrl": "https://images.unsplash.com/photo-1606674556490-c2bbb4ee05e5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3YWxsJTIwY2xvY2t8ZW58MHx8fHwxNzY0MjY3NTExfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wall clock"
+    },
+    {
+      "id": "category-vases",
+      "description": "Category image for vases.",
+      "imageUrl": "https://images.unsplash.com/photo-1631125915902-d8abe9225ff2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx2YXNlc3xlbnwwfHx8fDE3NjQzNDAzNDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vases"
+    },
+    {
+      "id": "category-textiles",
+      "description": "Category image for textiles.",
+      "imageUrl": "https://images.unsplash.com/photo-1655149238677-9b5cb1a0afc6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx0ZXh0aWxlc3xlbnwwfHx8fDE3NjQzNDAzNDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "textiles"
+    },
+    {
+      "id": "category-lighting",
+      "description": "Category image for lighting.",
+      "imageUrl": "https://images.unsplash.com/photo-1553095066-5014bc7b7f2d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxsaWdodGluZ3xlbnwwfHx8fDE3NjQzNDAzNDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "lighting"
+    },
+    {
+      "id": "category-decor",
+      "description": "Category image for decor.",
+      "imageUrl": "https://images.unsplash.com/photo-1519710164239-da123dc03ef4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkZWNvcnxlbnwwfHx8fDE3NjQzNDAzNDF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "decor"
+    }
+  ]
 }
